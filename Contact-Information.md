@@ -1,0 +1,1 @@
+Hi, if you would like to contact me regarding any of my apps and any bugs or issues you would like to be addressed, please send an email to: zfaganapps@gmail.com.  Please clearly state the app that you are inquiring about in your subject line.
